@@ -2,15 +2,9 @@
 
 <div align="left">
   <a href="https://img.shields.io/badges">
-    <img
-      alt="MIT_License"
-      src="https://img.shields.io/badge/License-MIT-green"
-      />
-    <img
-      alt="Language"
-      src="https://img.shields.io/badge/language-elisp-magenta"
-      />
-  </a>
+    <img alt="MIT_License" src="https://img.shields.io/badge/License-MIT-green" /></a>
+  <a href="https://img.shields.io/badges">
+    <img alt="Language" src="https://img.shields.io/badge/language-elisp-magenta" /></a>
 </div>
 
 ## Themes
